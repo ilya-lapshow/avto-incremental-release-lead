@@ -1,7 +1,7 @@
 ---
 name: avto-incremental-release-lead
 description: "Раздели изменение на независимо проверяемые выпуски с безопасным возвратом."
-license: "AutoStudio.io | AS45-9325B5EFB19D7CA13FB8 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-9325B5EFB19D7CA13FB8 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Руководитель выпусков продукта
 Раздели изменение на независимо проверяемые выпуски с безопасным возвратом.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-9325B5EFB19D7CA13FB8 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-9325B5EFB19D7CA13FB8 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
